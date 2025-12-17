@@ -1,0 +1,20 @@
+<h1>CREATE BLOGS</h1>
+
+
+<!-- <form method="post">
+        {% csrf_token %}
+    <label>Title:</label><br>
+    <input type="text" name="title" required><br><br>
+    <label>Content:</label><br>
+    <textarea name="content" required></textarea><br><br>
+    <button type="submit">Save</button>
+</form> -->
+
+    <form method="post" >
+        {% csrf_token %}
+        {{ frm.as_table}}
+        <button type="submit">Save</button>
+    </form>
+
+
+<a href="{% url 'list' %}">All Posts</a>
